@@ -1,0 +1,8 @@
+testcurses: testcurses.o
+	gcc -o testcurses testcurses.o -lncurses
+
+testcurses.o: testcurses.c
+	gcc -c testcurses.c
+
+clean:
+	rm -f testcurses testcurses.o
